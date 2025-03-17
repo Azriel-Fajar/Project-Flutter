@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342649940992",
+    "project_id": "pujituhan-c2921",
+    "storage_bucket": "pujituhan-c2921.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342649940992:android:a148d4136871470018fce5",
+        "android_client_info": {
+          "package_name": "com.example.pujituhan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcqoWVCCKyFn0gC9N8bXOUspQRiY-E16Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
